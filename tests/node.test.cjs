@@ -1,0 +1,4 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {Medicine,MedicineService}=require('../src/model');
+for(const [id,time,expected] of [['TC-01','00:00',true],['TC-02','23:59',true],['TC-03','-00:01',false],['TC-04','24:00',false]])test(id+' Medicine '+time,()=>{const m=new Medicine('M1','Vitamin C',time);assert.equal(m.isValid(),expected);});
+for(const name of ['', '   '])test('B1 invalid name '+JSON.stringify(name),()=>assert.equal(new Medicine('M1',name,'08:00').isValid(),false));
+for(const [id,name,time,expected] of [['TC-01','Vitamin C','00:00',true],['TC-02','Vitamin C','23:59',true],['TC-03','Vitamin C','-00:01',false],['TC-04','Vitamin C','24:00',false],['TC-06','','08:00',false],['TC-07','Vitamin C','',false]])test(id+' MedicineService',()=>{let count=0;const service=new MedicineService({save(){count++;}});assert.equal(service.addMedicine(name,time).isOk(),expected);assert.equal(count,expected?1:0);});
