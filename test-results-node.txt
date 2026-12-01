@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: TC-01 Medicine 00:00
+ok 1 - TC-01 Medicine 00:00
+  ---
+  duration_ms: 1.340072
+  type: 'test'
+  ...
+# Subtest: TC-02 Medicine 23:59
+ok 2 - TC-02 Medicine 23:59
+  ---
+  duration_ms: 1.275856
+  type: 'test'
+  ...
+# Subtest: TC-03 Medicine -00:01
+ok 3 - TC-03 Medicine -00:01
+  ---
+  duration_ms: 0.125147
+  type: 'test'
+  ...
+# Subtest: TC-04 Medicine 24:00
+ok 4 - TC-04 Medicine 24:00
+  ---
+  duration_ms: 0.101372
+  type: 'test'
+  ...
+# Subtest: B1 invalid name ""
+ok 5 - B1 invalid name ""
+  ---
+  duration_ms: 0.223374
+  type: 'test'
+  ...
+# Subtest: B1 invalid name "   "
+ok 6 - B1 invalid name "   "
+  ---
+  duration_ms: 0.098217
+  type: 'test'
+  ...
+# Subtest: TC-01 MedicineService
+ok 7 - TC-01 MedicineService
+  ---
+  duration_ms: 3.224849
+  type: 'test'
+  ...
+# Subtest: TC-02 MedicineService
+ok 8 - TC-02 MedicineService
+  ---
+  duration_ms: 0.216153
+  type: 'test'
+  ...
+# Subtest: TC-03 MedicineService
+ok 9 - TC-03 MedicineService
+  ---
+  duration_ms: 0.196384
+  type: 'test'
+  ...
+# Subtest: TC-04 MedicineService
+ok 10 - TC-04 MedicineService
+  ---
+  duration_ms: 0.09384
+  type: 'test'
+  ...
+# Subtest: TC-06 MedicineService
+ok 11 - TC-06 MedicineService
+  ---
+  duration_ms: 0.102904
+  type: 'test'
+  ...
+# Subtest: TC-07 MedicineService
+ok 12 - TC-07 MedicineService
+  ---
+  duration_ms: 0.103925
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 104.54729
+# start of coverage report
+# ---------------------------------------------------------------
+# file           | line % | branch % | funcs % | uncovered lines
+# ---------------------------------------------------------------
+# src            |        |          |         | 
+#  model.js      |  97.56 |    94.44 |   31.03 | 27
+# tests          |        |          |         | 
+#  node.test.cjs | 100.00 |   100.00 |  100.00 | 
+# ---------------------------------------------------------------
+# all files      |  97.78 |    96.43 |   39.39 | 
+# ---------------------------------------------------------------
+# end of coverage report

@@ -1,0 +1,1 @@
+{"name":"mymeds","version":"1.0.0","private":true,"scripts":{"test":"jest --verbose","coverage":"jest --coverage","test:node":"node --test tests/node.test.cjs"},"devDependencies":{"jest":"^29.7.0"},"jest":{"testMatch":["**/*.jest.test.js"],"collectCoverageFrom":["src/model.js"]}}
